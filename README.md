@@ -1,3 +1,5 @@
+> **This project is archived and no longer maintained.** For unit conversion today, see [mathjs](https://mathjs.org/docs/datatypes/units.html) (JavaScript) or [UnitsNet](https://github.com/angularsen/UnitsNet) (.NET).
+
 Measurement Common
 ==================
 
@@ -99,21 +101,23 @@ Within a dimension, units can be converted by converting an amount from the init
 
 ### Converting to a base unit
 
-`(initial unit amount - offset) / multiplier = base unit amount`
+Every `multiplier` and `offset` describes how to get from the unit to the dimension's base unit:
 
-e.g. (10 inches - 0) / 0.0254 = 0.254 metres
+`(initial unit amount x multiplier) + offset = base unit amount`
 
-e.g. (28 celsius - -273.15) / 1 = 301.15 kelvin
+e.g. (10 inches x 0.0254) + 0 = 0.254 metres
 
-(note, the operation here is merely the inverse of converting from a base unit)
+e.g. (28 celsius x 1) + 273.15 = 301.15 kelvin
 
 ### Converting from a base unit
 
-`(base unit amount x multiplier) + offset = converted unit amount`
+This is the inverse of the operation above:
 
-e.g. (0.254 metres x 0.9144) + 0 = 0.2322576 yards
+`(base unit amount - offset) / multiplier = converted unit amount`
 
-e.g. (301.15 kelvin x 1.8) + -459.67 = 82.4 fahrenheit
+e.g. (0.254 metres - 0) / 0.9144 = 0.2777... yards
+
+e.g. (301.15 kelvin - 255.3722...) / 0.5555... = 82.4 fahrenheit
 
 ## Systems Hierarchy
 We have constructed a (flattened) hierarchy of systems that represent the usages of units in the real world while minimising the systems needing to be detailed against each unit.

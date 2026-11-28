@@ -1234,7 +1234,7 @@
 					"type": "si",
 					"systems": ["siCommon"],
 					"tags": ["cooking"],
-					"offset": -273.15
+					"offset": 273.15
 				},
 				"fahrenheit": {
 					"name": "fahrenheit",
@@ -1243,8 +1243,8 @@
 					"type": "customary",
 					"systems": ["englishUnits", "imperial", "usCustomary"],
 					"tags": ["cooking"],
-					"multiplier": 1.8,
-					"offset": -459.67
+					"multiplier": 0.5555555555555556,
+					"offset": 255.3722222222222
 				},
 				"rankine": {
 					"name": "rankine",
@@ -1254,7 +1254,7 @@
 					"type": "customary",
 					"systems": ["nonStandard"],
 					"rare": true,
-					"multiplier": 1.8
+					"multiplier": 0.5555555555555556
 				},
 				"romer": {
 					"name": "romer",
@@ -1264,8 +1264,8 @@
 					"type": "customary",
 					"systems": ["nonStandard"],
 					"rare": true,
-					"multiplier": 0.525,
-					"offset": -135.90375,
+					"multiplier": 1.9047619047619047,
+					"offset": 258.8642857142857,
 					"notes": "Technically Rømer"
 				},
 				"newton": {
@@ -1275,8 +1275,8 @@
 					"type": "customary",
 					"systems": ["nonStandard"],
 					"rare": true,
-					"multiplier": 0.33,
-					"offset": -90.1395
+					"multiplier": 3.0303030303030303,
+					"offset": 273.15
 				},
 				"delisle": {
 					"name": "delisle",
@@ -1286,8 +1286,8 @@
 					"type": "customary",
 					"systems": ["nonStandard"],
 					"rare": true,
-					"multiplier": -1.5,
-					"offset": 559.725
+					"multiplier": -0.6666666666666666,
+					"offset": 373.15
 				},
 				"reaumur": {
 					"name": "reaumur",
@@ -1297,8 +1297,8 @@
 					"type": "customary",
 					"systems": ["nonStandard"],
 					"rare": true,
-					"multiplier": 0.8,
-					"offset": -218.52,
+					"multiplier": 1.25,
+					"offset": 273.15,
 					"notes": "Technically Réaumur"
 				},
 				"planckTemperature": {
